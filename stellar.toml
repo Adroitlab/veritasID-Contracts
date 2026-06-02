@@ -1,0 +1,20 @@
+NETWORK_TESTNET="testnet"
+NETWORK_MAINNET="public"
+
+[[CONTRACTS]]
+name = "CredentialRegistry"
+network = "testnet"
+wasm = "target/wasm32-unknown-unknown/release/credential_registry.wasm"
+address = "YOUR_CREDENTIAL_REGISTRY_CONTRACT_ID"
+
+[[CONTRACTS]]
+name = "AccessControl"
+network = "testnet"
+wasm = "target/wasm32-unknown-unknown/release/access_control.wasm"
+address = "YOUR_ACCESS_CONTROL_CONTRACT_ID"
+
+[[CONTRACTS]]
+name = "VCRegistry"
+network = "testnet"
+wasm = "target/wasm32-unknown-unknown/release/vc_registry.wasm"
+address = "YOUR_VC_REGISTRY_CONTRACT_ID"
